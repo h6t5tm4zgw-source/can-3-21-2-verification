@@ -1,0 +1,241 @@
+# Allow-listed extract from bridge-phase4-mac.log
+# Whole original SHA-256 e2a9576a5aa8544f9a3853bcbddb82624dcc7f083be008b2c1435f6e84065dec
+=== Four ===
+=== FourBatch0 ===
+FourBatch0 PASS
+=== FourBatch1 ===
+FourBatch1 PASS
+=== FourBatch2 ===
+FourBatch2 PASS
+=== FourBatch3 ===
+FourBatch3 PASS
+=== FourBatch4 ===
+FourBatch4 PASS
+=== FourBatch5 ===
+FourBatch5 PASS
+=== FourBatch6 ===
+FourBatch6 PASS
+=== FourBatch7 ===
+FourBatch7 PASS
+=== FourBatch8 ===
+FourBatch8 PASS
+=== FourBatch9 ===
+FourBatch9 PASS
+=== FourBatch10 ===
+FourBatch10 PASS
+=== FourCases ===
+'SmallCell.Prices.Four.N8.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCases PASS
+=== SevenColor ===
+'SmallCell.Shared.Seven.deny' depends on axioms: [propext, Classical.choice, Quot.sound]
+SevenColor PASS
+=== Seven ===
+=== FourSevenRules ===
+'SmallCell.Prices.FourSeven.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.FourSeven.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.FourSeven.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.FourSeven.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.FourSeven.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.FourSeven.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourSevenRules PASS
+=== Color0Base ===
+Color0Base PASS
+=== Color0 ===
+'SmallCell.Shared.Seven.R0.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color0 PASS
+=== Color1Base ===
+Color1Base PASS
+=== Color1 ===
+'SmallCell.Shared.Seven.R1.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color1 PASS
+=== Color2Base ===
+Color2Base PASS
+=== Color2 ===
+'SmallCell.Shared.Seven.R2.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color2 PASS
+=== Color3Base ===
+Color3Base PASS
+=== Color3 ===
+'SmallCell.Shared.Seven.R3.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color3 PASS
+=== Color4Base ===
+Color4Base PASS
+=== Color4 ===
+'SmallCell.Shared.Seven.R4.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color4 PASS
+=== Color5Base ===
+Color5Base PASS
+=== Color5X0 ===
+Color5X0 PASS
+=== Color5 ===
+'SmallCell.Shared.Seven.R5.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color5 PASS
+=== Color6Base ===
+Color6Base PASS
+=== Color6X0 ===
+Color6X0 PASS
+=== Color6X16 ===
+Color6X16 PASS
+=== Color6X32 ===
+Color6X32 PASS
+=== Color6X48 ===
+Color6X48 PASS
+=== Color6X64 ===
+Color6X64 PASS
+=== Color6X80 ===
+Color6X80 PASS
+=== Color6 ===
+'SmallCell.Shared.Seven.R6.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color6 PASS
+=== Color7Base ===
+Color7Base PASS
+=== Color7X0 ===
+Color7X0 PASS
+=== Color7 ===
+'SmallCell.Shared.Seven.R7.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color7 PASS
+=== Color8Base ===
+Color8Base PASS
+=== Color8X0 ===
+Color8X0 PASS
+=== Color8 ===
+'SmallCell.Shared.Seven.R8.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color8 PASS
+=== Color9Base ===
+Color9Base PASS
+=== Color9 ===
+'SmallCell.Shared.Seven.R9.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color9 PASS
+=== Color10Base ===
+Color10Base PASS
+=== Color10X0 ===
+Color10X0 PASS
+=== Color10X16 ===
+Color10X16 PASS
+=== Color10X32 ===
+Color10X32 PASS
+=== Color10 ===
+'SmallCell.Shared.Seven.R10.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color10 PASS
+=== Color11Base ===
+Color11Base PASS
+=== Color11 ===
+'SmallCell.Shared.Seven.R11.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color11 PASS
+=== Color12Base ===
+Color12Base PASS
+=== Color12 ===
+'SmallCell.Shared.Seven.R12.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color12 PASS
+=== Color13Base ===
+Color13Base PASS
+=== Color13 ===
+'SmallCell.Shared.Seven.R13.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color13 PASS
+=== Color14Base ===
+Color14Base PASS
+=== Color14 ===
+'SmallCell.Shared.Seven.R14.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color14 PASS
+=== Color15Base ===
+Color15Base PASS
+=== Color15 ===
+'SmallCell.Shared.Seven.R15.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color15 PASS
+=== FourSevenCases ===
+'SmallCell.Prices.FourSeven.N7.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourSevenCases PASS
+=== StarLedger ===
+'SmallCell.Prices.StarPrice.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarLedger PASS
+=== StarRegion ===
+'SmallCell.Prices.StarPrice.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.StarPrice.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarRegion PASS
+=== StarSum ===
+'SmallCell.Prices.StarPrice.destroy' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarSum PASS
+=== StarRestore ===
+'SmallCell.Prices.StarPrice.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarRestore PASS
+=== One ===
+=== SingleRules ===
+'SmallCell.Prices.Single.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Single.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Single.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Single.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Single.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Single.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+SingleRules PASS
+=== Color16Base ===
+Color16Base PASS
+=== Color16 ===
+'SmallCell.Shared.Seven.R16.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color16 PASS
+=== Color17Base ===
+Color17Base PASS
+=== Color17 ===
+'SmallCell.Shared.Seven.R17.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color17 PASS
+=== Color18Base ===
+Color18Base PASS
+=== Color18 ===
+'SmallCell.Shared.Seven.R18.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color18 PASS
+=== Color19Base ===
+Color19Base PASS
+=== Color19 ===
+'SmallCell.Shared.Seven.R19.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color19 PASS
+=== Color20Base ===
+Color20Base PASS
+=== Color20 ===
+'SmallCell.Shared.Seven.R20.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color20 PASS
+=== Color21Base ===
+Color21Base PASS
+=== Color21 ===
+'SmallCell.Shared.Seven.R21.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color21 PASS
+=== Color22Base ===
+Color22Base PASS
+=== Color22X0 ===
+Color22X0 PASS
+=== Color22X16 ===
+Color22X16 PASS
+=== Color22 ===
+'SmallCell.Shared.Seven.R22.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color22 PASS
+=== Color23Base ===
+Color23Base PASS
+=== Color23 ===
+'SmallCell.Shared.Seven.R23.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color23 PASS
+=== Color24Base ===
+Color24Base PASS
+=== Color24 ===
+'SmallCell.Shared.Seven.R24.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color24 PASS
+=== Color25Base ===
+Color25Base PASS
+=== Color25 ===
+'SmallCell.Shared.Seven.R25.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color25 PASS
+=== Color26Base ===
+Color26Base PASS
+=== Color26 ===
+'SmallCell.Shared.Seven.R26.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color26 PASS
+=== Color27Base ===
+Color27Base PASS
+=== Color27 ===
+'SmallCell.Shared.Seven.R27.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color27 PASS
+=== Color28Base ===
+Color28Base PASS
+=== Color28 ===
+'SmallCell.Shared.Seven.R28.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Color28 PASS
+=== SingleCases ===
+'SmallCell.Prices.Single.N7.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SingleCases PASS

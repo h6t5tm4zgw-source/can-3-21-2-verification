@@ -1,0 +1,48 @@
+# Allow-listed extract from balanced-eight-mac.log
+# Whole original SHA-256 0f7abd8496e1ccb787862d266a1feb6e94df1b732ca03dd548362e4b782165e2
+=== Generate ===
+=== BalancedEight ===
+'SmallCell.Shared.Eight.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+BalancedEight PASS
+=== DirtyResidual ===
+'SmallCell.Prices.Dirty.across_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Dirty.across_six_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Dirty.opposite_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Dirty.residual_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+DirtyResidual PASS
+=== LocalSix ===
+'SmallCell.Prices.LocalSix.local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.LocalSix.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalSix PASS
+=== Unpaid ===
+'SmallCell.Prices.fifteen_unpaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.residual_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unpaid PASS
+=== Ends ===
+'SmallCell.Prices.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ends PASS
+=== EightWindow ===
+'SmallCell.Prices.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.residual_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+EightWindow PASS
+=== Complement ===
+'SmallCell.Prices.LocalSix.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Complement PASS
+=== Planes ===
+'SmallCell.Prices.Box.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Planes PASS
+=== Prefix ===
+'SmallCell.Prices.Box.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prefix PASS
+=== Filters ===
+'SmallCell.Prices.Box.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Filters PASS
+=== Routes ===
+'SmallCell.Prices.Box.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Box.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+Routes PASS
+=== Seed ===
+'SmallCell.Prices.Box.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Box.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Box.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Seed PASS

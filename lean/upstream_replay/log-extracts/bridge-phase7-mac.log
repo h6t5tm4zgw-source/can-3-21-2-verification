@@ -1,0 +1,133 @@
+# Allow-listed extract from bridge-phase7-mac.log
+# Whole original SHA-256 4e19c36bd9afe4ac95c896fefa9905f9c0e08901115cb63ee259b049438166e9
+=== Clique ===
+'SmallCell.Clique.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Clique.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clique PASS
+=== Near ===
+'SmallCell.Clique.near_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Clique.of_OK' depends on axioms: [propext, Quot.sound]
+'SmallCell.Clique.rows_at' depends on axioms: [propext, Quot.sound]
+Near PASS
+=== Refute ===
+'SmallCell.Clique.scan_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Clique.refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Refute PASS
+starts14 EXACT MATCH
+=== LateRules ===
+'SmallCell.Prices.Late.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.shut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Late.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LateRules PASS
+=== LateStarts ===
+LateStarts PASS
+=== LateG0x0 ===
+LateG0x0 PASS
+=== LateG0x1 ===
+LateG0x1 PASS
+=== LateG1x0 ===
+LateG1x0 PASS
+=== LateG2x0 ===
+LateG2x0 PASS
+=== LateG2x1 ===
+LateG2x1 PASS
+=== LateG2x2 ===
+LateG2x2 PASS
+=== LateG3x0 ===
+LateG3x0 PASS
+=== LateG4x0 ===
+LateG4x0 PASS
+=== LateG4x1 ===
+LateG4x1 PASS
+=== LateG5x0 ===
+LateG5x0 PASS
+=== LateG5x1 ===
+LateG5x1 PASS
+=== LateG6x0 ===
+LateG6x0 PASS
+=== LateG7x0 ===
+LateG7x0 PASS
+=== LateG8x0 ===
+LateG8x0 PASS
+=== LateG8x1 ===
+LateG8x1 PASS
+=== LateG9x0 ===
+LateG9x0 PASS
+=== LateG10x0 ===
+LateG10x0 PASS
+=== LateG11x0 ===
+LateG11x0 PASS
+=== LateG12x0 ===
+LateG12x0 PASS
+=== LateG12x1 ===
+LateG12x1 PASS
+=== LateG12x2 ===
+LateG12x2 PASS
+=== LateG12x3 ===
+LateG12x3 PASS
+=== LateG12x4 ===
+LateG12x4 PASS
+=== LateG12x5 ===
+LateG12x5 PASS
+=== LateG13x0 ===
+LateG13x0 PASS
+=== LateG13x1 ===
+LateG13x1 PASS
+=== LateG13x2 ===
+LateG13x2 PASS
+=== LateG13x3 ===
+LateG13x3 PASS
+=== LateG13x4 ===
+LateG13x4 PASS
+=== LateG14x0 ===
+LateG14x0 PASS
+=== LateG15x0 ===
+LateG15x0 PASS
+=== LateG15x1 ===
+LateG15x1 PASS
+=== LateG16x0 ===
+LateG16x0 PASS
+=== LateG17x0 ===
+LateG17x0 PASS
+=== LateG18x0 ===
+LateG18x0 PASS
+=== LateG18x1 ===
+LateG18x1 PASS
+=== LateG19x0 ===
+LateG19x0 PASS
+=== LateG20x0 ===
+LateG20x0 PASS
+=== LateG20x1 ===
+LateG20x1 PASS
+=== LateG20x2 ===
+LateG20x2 PASS
+=== LateG20x3 ===
+LateG20x3 PASS
+=== LateG20x4 ===
+LateG20x4 PASS
+=== LateG20x5 ===
+LateG20x5 PASS
+=== LateG20x6 ===
+LateG20x6 PASS
+=== LateG20x7 ===
+LateG20x7 PASS
+=== LateG20x8 ===
+LateG20x8 PASS
+=== LateG20x9 ===
+LateG20x9 PASS
+=== LateG20x10 ===
+LateG20x10 PASS
+=== LateG20x11 ===
+LateG20x11 PASS
+=== LateG20x12 ===
+LateG20x12 PASS
+=== LateG20x13 ===
+LateG20x13 PASS
+=== LateCases ===
+'SmallCell.Prices.Late.N7.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+LateCases PASS

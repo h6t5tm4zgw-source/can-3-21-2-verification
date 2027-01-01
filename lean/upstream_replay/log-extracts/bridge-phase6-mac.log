@@ -1,0 +1,1117 @@
+# Allow-listed extract from bridge-phase6-mac.log
+# Whole original SHA-256 0efc2856b81883b14279825a55936264b0d08dcdf07af301d439eaba536e0fb8
+=== Majority ===
+'SmallCell.Shared.Majority.deny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Majority PASS
+=== Majority ===
+=== ExtremeRules ===
+'SmallCell.Prices.Extreme.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Extreme.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Extreme.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Extreme.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Extreme.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Extreme.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtremeRules PASS
+=== Major0 ===
+'SmallCell.Shared.Majority.R0.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R1.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R2.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R3.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R4.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R5.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R6.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R7.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major0 PASS
+=== Major8 ===
+'SmallCell.Shared.Majority.R8.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R9.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R10.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R11.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R12.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R13.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R14.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R15.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major8 PASS
+=== Major16 ===
+'SmallCell.Shared.Majority.R16.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R17.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R18.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R19.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R20.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R21.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R22.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R23.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major16 PASS
+=== Major24 ===
+'SmallCell.Shared.Majority.R24.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R25.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R26.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R27.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R28.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R29.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R30.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R31.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major24 PASS
+=== Major32 ===
+'SmallCell.Shared.Majority.R32.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R33.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R34.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R35.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R36.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R37.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R38.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major32 PASS
+=== Major39 ===
+'SmallCell.Shared.Majority.R39.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R40.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R41.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R42.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R43.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R44.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R45.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R46.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major39 PASS
+=== Major47 ===
+'SmallCell.Shared.Majority.R47.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R48.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R49.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R50.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R51.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R52.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R53.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R54.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major47 PASS
+=== Major55 ===
+'SmallCell.Shared.Majority.R55.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R56.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R57.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R58.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R59.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R60.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R61.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R62.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major55 PASS
+=== Major63 ===
+'SmallCell.Shared.Majority.R63.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R64.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R65.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R66.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R67.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R68.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R69.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R70.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major63 PASS
+=== Major71 ===
+'SmallCell.Shared.Majority.R71.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R72.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R73.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R74.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R75.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R76.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R77.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R78.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major71 PASS
+=== Major79 ===
+'SmallCell.Shared.Majority.R79.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R80.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R81.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R82.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R83.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R84.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R85.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R86.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major79 PASS
+=== Major87 ===
+'SmallCell.Shared.Majority.R87.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R88.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R89.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R90.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R91.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R92.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R93.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R94.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major87 PASS
+=== Major95 ===
+'SmallCell.Shared.Majority.R95.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R96.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R97.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R98.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R99.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R100.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R101.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R102.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major95 PASS
+=== Major103 ===
+'SmallCell.Shared.Majority.R103.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R104.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R105.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R106.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R107.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R108.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R109.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R110.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major103 PASS
+=== Major111 ===
+'SmallCell.Shared.Majority.R111.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R112.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R113.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R114.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R115.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R116.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R117.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R118.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major111 PASS
+=== Major119 ===
+'SmallCell.Shared.Majority.R119.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R120.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R121.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R122.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R123.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R124.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R125.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R126.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major119 PASS
+=== Major127 ===
+'SmallCell.Shared.Majority.R127.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R128.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R129.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R130.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R131.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R132.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R133.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R134.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major127 PASS
+=== Major135 ===
+'SmallCell.Shared.Majority.R135.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R136.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R137.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R138.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R139.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R140.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R141.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major135 PASS
+=== Major142 ===
+'SmallCell.Shared.Majority.R142.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R143.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R144.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R145.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R146.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R147.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R148.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R149.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major142 PASS
+=== Major150 ===
+'SmallCell.Shared.Majority.R150.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R151.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R152.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R153.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R154.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R155.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R156.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R157.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major150 PASS
+=== Major158 ===
+'SmallCell.Shared.Majority.R158.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R159.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R160.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R161.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R162.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R163.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R164.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R165.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major158 PASS
+=== Major166 ===
+'SmallCell.Shared.Majority.R166.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R167.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R168.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R169.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R170.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R171.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R172.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R173.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major166 PASS
+=== Major174 ===
+'SmallCell.Shared.Majority.R174.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R175.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R176.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R177.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R178.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R179.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R180.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R181.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major174 PASS
+=== Major182 ===
+'SmallCell.Shared.Majority.R182.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R183.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R184.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R185.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R186.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R187.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R188.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R189.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major182 PASS
+=== Major190 ===
+'SmallCell.Shared.Majority.R190.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R191.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R192.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R193.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R194.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R195.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R196.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R197.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major190 PASS
+=== Major198 ===
+'SmallCell.Shared.Majority.R198.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R199.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R200.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R201.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major198 PASS
+=== Major202 ===
+'SmallCell.Shared.Majority.R202.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R203.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R204.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major202 PASS
+=== Major205 ===
+'SmallCell.Shared.Majority.R205.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R206.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R207.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major205 PASS
+=== Major208 ===
+'SmallCell.Shared.Majority.R208.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R209.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R210.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major208 PASS
+=== Major211 ===
+'SmallCell.Shared.Majority.R211.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R212.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R213.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R214.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major211 PASS
+=== Major215 ===
+'SmallCell.Shared.Majority.R215.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R216.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R217.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R218.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major215 PASS
+=== Major219 ===
+'SmallCell.Shared.Majority.R219.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R220.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R221.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R222.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major219 PASS
+=== Major223 ===
+'SmallCell.Shared.Majority.R223.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R224.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R225.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major223 PASS
+=== Major226 ===
+'SmallCell.Shared.Majority.R226.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R227.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R228.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major226 PASS
+=== Major229 ===
+'SmallCell.Shared.Majority.R229.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R230.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R231.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R232.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R233.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R234.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major229 PASS
+=== Major235 ===
+'SmallCell.Shared.Majority.R235.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R236.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R237.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R238.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R239.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R240.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R241.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major235 PASS
+=== Major242 ===
+'SmallCell.Shared.Majority.R242.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R243.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R244.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R245.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major242 PASS
+=== Major246 ===
+'SmallCell.Shared.Majority.R246.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R247.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R248.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R249.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major246 PASS
+=== Major250 ===
+'SmallCell.Shared.Majority.R250.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R251.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major250 PASS
+=== Major252 ===
+'SmallCell.Shared.Majority.R252.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major252 PASS
+=== Major253 ===
+'SmallCell.Shared.Majority.R253.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R254.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major253 PASS
+=== Major255 ===
+'SmallCell.Shared.Majority.R255.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R256.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R257.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R258.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R259.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R260.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R261.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R262.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major255 PASS
+=== Major263 ===
+'SmallCell.Shared.Majority.R263.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R264.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R265.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R266.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R267.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R268.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R269.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R270.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major263 PASS
+=== Major271 ===
+'SmallCell.Shared.Majority.R271.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R272.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R273.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R274.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R275.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R276.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major271 PASS
+=== Major277 ===
+'SmallCell.Shared.Majority.R277.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R278.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R279.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R280.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R281.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R282.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R283.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major277 PASS
+=== Major284 ===
+'SmallCell.Shared.Majority.R284.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R285.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R286.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R287.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R288.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R289.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R290.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R291.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major284 PASS
+=== Major292 ===
+'SmallCell.Shared.Majority.R292.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R293.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R294.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R295.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R296.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R297.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R298.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R299.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major292 PASS
+=== Major300 ===
+'SmallCell.Shared.Majority.R300.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R301.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R302.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R303.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R304.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R305.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R306.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R307.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major300 PASS
+=== Major308 ===
+'SmallCell.Shared.Majority.R308.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R309.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R310.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R311.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R312.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R313.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major308 PASS
+=== Major314 ===
+'SmallCell.Shared.Majority.R314.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R315.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R316.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R317.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R318.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R319.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major314 PASS
+=== Major320 ===
+'SmallCell.Shared.Majority.R320.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R321.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R322.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R323.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R324.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R325.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R326.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R327.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major320 PASS
+=== Major328 ===
+'SmallCell.Shared.Majority.R328.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R329.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R330.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R331.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R332.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R333.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R334.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R335.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major328 PASS
+=== Major336 ===
+'SmallCell.Shared.Majority.R336.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R337.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R338.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R339.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R340.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R341.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R342.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R343.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major336 PASS
+=== Major344 ===
+'SmallCell.Shared.Majority.R344.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R345.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R346.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R347.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R348.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R349.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R350.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R351.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major344 PASS
+=== Major352 ===
+'SmallCell.Shared.Majority.R352.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R353.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R354.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R355.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R356.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R357.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major352 PASS
+=== Major358 ===
+'SmallCell.Shared.Majority.R358.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R359.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R360.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R361.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R362.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R363.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major358 PASS
+=== Major364 ===
+'SmallCell.Shared.Majority.R364.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R365.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R366.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R367.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R368.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R369.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major364 PASS
+=== Major370 ===
+'SmallCell.Shared.Majority.R370.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R371.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R372.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R373.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major370 PASS
+=== Major374 ===
+'SmallCell.Shared.Majority.R374.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R375.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R376.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R377.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R378.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R379.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R380.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major374 PASS
+=== Major381 ===
+'SmallCell.Shared.Majority.R381.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R382.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R383.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R384.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R385.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major381 PASS
+=== Major386 ===
+'SmallCell.Shared.Majority.R386.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R387.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R388.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R389.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major386 PASS
+=== Major390 ===
+'SmallCell.Shared.Majority.R390.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R391.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R392.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R393.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R394.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major390 PASS
+=== Major395 ===
+'SmallCell.Shared.Majority.R395.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R396.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R397.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R398.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R399.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R400.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R401.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major395 PASS
+=== Major402 ===
+'SmallCell.Shared.Majority.R402.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R403.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R404.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R405.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R406.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R407.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R408.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major402 PASS
+=== Major409 ===
+'SmallCell.Shared.Majority.R409.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R410.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R411.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R412.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R413.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R414.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R415.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R416.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major409 PASS
+=== Major417 ===
+'SmallCell.Shared.Majority.R417.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R418.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R419.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R420.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R421.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R422.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R423.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major417 PASS
+=== Major424 ===
+'SmallCell.Shared.Majority.R424.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R425.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R426.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R427.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R428.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R429.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R430.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major424 PASS
+=== Major431 ===
+'SmallCell.Shared.Majority.R431.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R432.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R433.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R434.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R435.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R436.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R437.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R438.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major431 PASS
+=== Major439 ===
+'SmallCell.Shared.Majority.R439.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R440.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R441.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R442.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R443.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R444.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R445.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R446.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major439 PASS
+=== Major447 ===
+'SmallCell.Shared.Majority.R447.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R448.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R449.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R450.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R451.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R452.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R453.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major447 PASS
+=== Major454 ===
+'SmallCell.Shared.Majority.R454.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R455.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R456.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R457.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R458.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R459.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R460.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R461.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major454 PASS
+=== Major462 ===
+'SmallCell.Shared.Majority.R462.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R463.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R464.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R465.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R466.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R467.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major462 PASS
+=== Major468 ===
+'SmallCell.Shared.Majority.R468.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R469.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R470.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R471.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R472.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major468 PASS
+=== Major473 ===
+'SmallCell.Shared.Majority.R473.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R474.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R475.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R476.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R477.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R478.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major473 PASS
+=== Major479 ===
+'SmallCell.Shared.Majority.R479.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R480.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major479 PASS
+=== Major481 ===
+'SmallCell.Shared.Majority.R481.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R482.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R483.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major481 PASS
+=== Major484 ===
+'SmallCell.Shared.Majority.R484.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R485.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R486.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R487.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R488.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major484 PASS
+=== Major489 ===
+'SmallCell.Shared.Majority.R489.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R490.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R491.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R492.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R493.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R494.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R495.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R496.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major489 PASS
+=== Major497 ===
+'SmallCell.Shared.Majority.R497.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R498.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R499.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R500.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R501.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R502.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major497 PASS
+=== Major503 ===
+'SmallCell.Shared.Majority.R503.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R504.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R505.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R506.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R507.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R508.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major503 PASS
+=== Major509 ===
+'SmallCell.Shared.Majority.R509.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R510.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R511.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R512.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R513.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R514.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R515.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major509 PASS
+=== Major516 ===
+'SmallCell.Shared.Majority.R516.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R517.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R518.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R519.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R520.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R521.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R522.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major516 PASS
+=== Major523 ===
+'SmallCell.Shared.Majority.R523.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R524.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R525.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R526.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R527.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R528.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major523 PASS
+=== Major529 ===
+'SmallCell.Shared.Majority.R529.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R530.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R531.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R532.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R533.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R534.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major529 PASS
+=== Major535 ===
+'SmallCell.Shared.Majority.R535.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R536.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R537.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R538.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R539.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R540.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major535 PASS
+=== Major541 ===
+'SmallCell.Shared.Majority.R541.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R542.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R543.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R544.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R545.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R546.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R547.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major541 PASS
+=== Major548 ===
+'SmallCell.Shared.Majority.R548.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R549.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R550.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R551.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R552.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R553.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major548 PASS
+=== Major554 ===
+'SmallCell.Shared.Majority.R554.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R555.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R556.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R557.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R558.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R559.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major554 PASS
+=== Major560 ===
+'SmallCell.Shared.Majority.R560.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R561.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R562.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R563.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R564.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R565.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major560 PASS
+=== Major566 ===
+'SmallCell.Shared.Majority.R566.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R567.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R568.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R569.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R570.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R571.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R572.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major566 PASS
+=== Major573 ===
+'SmallCell.Shared.Majority.R573.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R574.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R575.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R576.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R577.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R578.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R579.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major573 PASS
+=== Major580 ===
+'SmallCell.Shared.Majority.R580.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R581.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R582.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R583.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R584.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R585.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R586.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R587.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major580 PASS
+=== Major588 ===
+'SmallCell.Shared.Majority.R588.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R589.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R590.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R591.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R592.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R593.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R594.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R595.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major588 PASS
+=== Major596 ===
+'SmallCell.Shared.Majority.R596.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R597.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R598.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R599.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R600.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R601.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R602.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R603.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major596 PASS
+=== Major604 ===
+'SmallCell.Shared.Majority.R604.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R605.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R606.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R607.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R608.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R609.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R610.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R611.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major604 PASS
+=== Major612 ===
+'SmallCell.Shared.Majority.R612.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R613.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R614.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R615.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R616.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R617.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R618.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R619.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major612 PASS
+=== Major620 ===
+'SmallCell.Shared.Majority.R620.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R621.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R622.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R623.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R624.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R625.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R626.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R627.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major620 PASS
+=== Major628 ===
+'SmallCell.Shared.Majority.R628.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R629.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R630.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R631.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R632.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R633.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R634.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R635.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major628 PASS
+=== Major636 ===
+'SmallCell.Shared.Majority.R636.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R637.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R638.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R639.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R640.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R641.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R642.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R643.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major636 PASS
+=== Major644 ===
+'SmallCell.Shared.Majority.R644.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R645.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R646.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R647.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R648.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Shared.Majority.R649.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Major644 PASS
+=== ExtremeG0x0 ===
+ExtremeG0x0 PASS
+=== ExtremeG0x1 ===
+ExtremeG0x1 PASS
+=== ExtremeG0x2 ===
+ExtremeG0x2 PASS
+=== ExtremeG0x3 ===
+ExtremeG0x3 PASS
+=== ExtremeG0x4 ===
+ExtremeG0x4 PASS
+=== ExtremeG0x5 ===
+ExtremeG0x5 PASS
+=== ExtremeG0x6 ===
+ExtremeG0x6 PASS
+=== ExtremeG0x7 ===
+ExtremeG0x7 PASS
+=== ExtremeG0x8 ===
+ExtremeG0x8 PASS
+=== ExtremeG0x9 ===
+ExtremeG0x9 PASS
+=== ExtremeG0x10 ===
+ExtremeG0x10 PASS
+=== ExtremeG0x11 ===
+ExtremeG0x11 PASS
+=== ExtremeG0x12 ===
+ExtremeG0x12 PASS
+=== ExtremeG0x13 ===
+ExtremeG0x13 PASS
+=== ExtremeG0x14 ===
+ExtremeG0x14 PASS
+=== ExtremeG0x15 ===
+ExtremeG0x15 PASS
+=== ExtremeG1x0 ===
+ExtremeG1x0 PASS
+=== ExtremeG1x1 ===
+ExtremeG1x1 PASS
+=== ExtremeG2x0 ===
+ExtremeG2x0 PASS
+=== ExtremeG2x1 ===
+ExtremeG2x1 PASS
+=== ExtremeG3x0 ===
+ExtremeG3x0 PASS
+=== ExtremeG3x1 ===
+ExtremeG3x1 PASS
+=== ExtremeG4x0 ===
+ExtremeG4x0 PASS
+=== ExtremeG4x1 ===
+ExtremeG4x1 PASS
+=== ExtremeG4x2 ===
+ExtremeG4x2 PASS
+=== ExtremeG5x0 ===
+ExtremeG5x0 PASS
+=== ExtremeG5x1 ===
+ExtremeG5x1 PASS
+=== ExtremeG5x2 ===
+ExtremeG5x2 PASS
+=== ExtremeG5x3 ===
+ExtremeG5x3 PASS
+=== ExtremeG5x4 ===
+ExtremeG5x4 PASS
+=== ExtremeG6x0 ===
+ExtremeG6x0 PASS
+=== ExtremeG6x1 ===
+ExtremeG6x1 PASS
+=== ExtremeG6x2 ===
+ExtremeG6x2 PASS
+=== ExtremeG6x3 ===
+ExtremeG6x3 PASS
+=== ExtremeG6x4 ===
+ExtremeG6x4 PASS
+=== ExtremeG6x5 ===
+ExtremeG6x5 PASS
+=== ExtremeG6x6 ===
+ExtremeG6x6 PASS
+=== ExtremeG7x0 ===
+ExtremeG7x0 PASS
+=== ExtremeG8x0 ===
+ExtremeG8x0 PASS
+=== ExtremeG8x1 ===
+ExtremeG8x1 PASS
+=== ExtremeG8x2 ===
+ExtremeG8x2 PASS
+=== ExtremeG9x0 ===
+ExtremeG9x0 PASS
+=== ExtremeG10x0 ===
+ExtremeG10x0 PASS
+=== ExtremeG10x1 ===
+ExtremeG10x1 PASS
+=== ExtremeG10x2 ===
+ExtremeG10x2 PASS
+=== ExtremeG10x3 ===
+ExtremeG10x3 PASS
+=== ExtremeG10x4 ===
+ExtremeG10x4 PASS
+=== ExtremeG10x5 ===
+ExtremeG10x5 PASS
+=== ExtremeG10x6 ===
+ExtremeG10x6 PASS
+=== ExtremeG10x7 ===
+ExtremeG10x7 PASS
+=== ExtremeG10x8 ===
+ExtremeG10x8 PASS
+=== ExtremeG10x9 ===
+ExtremeG10x9 PASS
+=== ExtremeG10x10 ===
+ExtremeG10x10 PASS
+=== ExtremeG10x11 ===
+ExtremeG10x11 PASS
+=== ExtremeG10x12 ===
+ExtremeG10x12 PASS
+=== ExtremeG10x13 ===
+ExtremeG10x13 PASS
+=== ExtremeG10x14 ===
+ExtremeG10x14 PASS
+=== ExtremeG10x15 ===
+ExtremeG10x15 PASS
+=== ExtremeG10x16 ===
+ExtremeG10x16 PASS
+=== ExtremeG10x17 ===
+ExtremeG10x17 PASS
+=== ExtremeG10x18 ===
+ExtremeG10x18 PASS
+=== ExtremeG10x19 ===
+ExtremeG10x19 PASS
+=== ExtremeG10x20 ===
+ExtremeG10x20 PASS
+=== ExtremeG10x21 ===
+ExtremeG10x21 PASS
+=== ExtremeG10x22 ===
+ExtremeG10x22 PASS
+=== ExtremeG10x23 ===
+ExtremeG10x23 PASS
+=== ExtremeG10x24 ===
+ExtremeG10x24 PASS
+=== ExtremeG10x25 ===
+ExtremeG10x25 PASS
+=== ExtremeG10x26 ===
+ExtremeG10x26 PASS
+=== ExtremeG10x27 ===
+ExtremeG10x27 PASS
+=== ExtremeG10x28 ===
+ExtremeG10x28 PASS
+=== ExtremeG10x29 ===
+ExtremeG10x29 PASS
+=== ExtremeG10x30 ===
+ExtremeG10x30 PASS
+=== ExtremeG10x31 ===
+ExtremeG10x31 PASS
+=== ExtremeG10x32 ===
+ExtremeG10x32 PASS
+=== ExtremeG10x33 ===
+ExtremeG10x33 PASS
+=== ExtremeG10x34 ===
+ExtremeG10x34 PASS
+=== ExtremeG10x35 ===
+ExtremeG10x35 PASS
+=== ExtremeG10x36 ===
+ExtremeG10x36 PASS
+=== ExtremeG10x37 ===
+ExtremeG10x37 PASS
+=== ExtremeG10x38 ===
+ExtremeG10x38 PASS
+=== ExtremeG10x39 ===
+ExtremeG10x39 PASS
+=== ExtremeG10x40 ===
+ExtremeG10x40 PASS
+=== ExtremeG10x41 ===
+ExtremeG10x41 PASS
+=== ExtremeG10x42 ===
+ExtremeG10x42 PASS
+=== ExtremeG10x43 ===
+ExtremeG10x43 PASS
+=== ExtremeG10x44 ===
+ExtremeG10x44 PASS
+=== ExtremeG10x45 ===
+ExtremeG10x45 PASS
+=== ExtremeG10x46 ===
+ExtremeG10x46 PASS
+=== ExtremeG10x47 ===
+ExtremeG10x47 PASS
+=== ExtremeG10x48 ===
+ExtremeG10x48 PASS
+=== ExtremeG10x49 ===
+ExtremeG10x49 PASS
+=== ExtremeG10x50 ===
+ExtremeG10x50 PASS
+=== ExtremeG10x51 ===
+ExtremeG10x51 PASS
+=== ExtremeG10x52 ===
+ExtremeG10x52 PASS
+=== ExtremeG10x53 ===
+ExtremeG10x53 PASS
+=== ExtremeG10x54 ===
+ExtremeG10x54 PASS
+=== ExtremeG10x55 ===
+ExtremeG10x55 PASS
+=== ExtremeG10x56 ===
+ExtremeG10x56 PASS
+=== ExtremeG10x57 ===
+ExtremeG10x57 PASS
+=== ExtremeG10x58 ===
+ExtremeG10x58 PASS
+=== ExtremeG10x59 ===
+ExtremeG10x59 PASS
+=== ExtremeG10x60 ===
+ExtremeG10x60 PASS
+=== ExtremeG10x61 ===
+ExtremeG10x61 PASS
+=== ExtremeG10x62 ===
+ExtremeG10x62 PASS
+=== ExtremeG10x63 ===
+ExtremeG10x63 PASS
+=== ExtremeG10x64 ===
+ExtremeG10x64 PASS
+=== ExtremeG10x65 ===
+ExtremeG10x65 PASS
+=== ExtremeG10x66 ===
+ExtremeG10x66 PASS
+=== ExtremeG10x67 ===
+ExtremeG10x67 PASS
+=== ExtremeG10x68 ===
+ExtremeG10x68 PASS
+=== ExtremeG10x69 ===
+ExtremeG10x69 PASS
+=== ExtremeG10x70 ===
+ExtremeG10x70 PASS
+=== ExtremeG10x71 ===
+ExtremeG10x71 PASS
+=== ExtremeG10x72 ===
+ExtremeG10x72 PASS
+=== ExtremeG10x73 ===
+ExtremeG10x73 PASS
+=== ExtremeG10x74 ===
+ExtremeG10x74 PASS
+=== ExtremeG10x75 ===
+ExtremeG10x75 PASS
+=== ExtremeG10x76 ===
+ExtremeG10x76 PASS
+=== ExtremeG10x77 ===
+ExtremeG10x77 PASS
+=== ExtremeG10x78 ===
+ExtremeG10x78 PASS
+=== ExtremeG10x79 ===
+ExtremeG10x79 PASS
+=== ExtremeG10x80 ===
+ExtremeG10x80 PASS
+=== ExtremeG10x81 ===
+ExtremeG10x81 PASS
+=== ExtremeG10x82 ===
+ExtremeG10x82 PASS
+=== ExtremeCases ===
+'SmallCell.Prices.Extreme.N8.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtremeCases PASS

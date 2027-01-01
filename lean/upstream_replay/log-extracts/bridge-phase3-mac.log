@@ -1,0 +1,40 @@
+# Allow-listed extract from bridge-phase3-mac.log
+# Whole original SHA-256 43bcc73e8d479e29f2f5c98df347a1b6c131deabd17d822a6256251ab14127a7
+=== SCRIPT ===
+=== SCRIPT ===
+=== SCRIPT ===
+=== SCRIPT ===
+=== SCRIPT ===
+=== SCRIPT ===
+=== SCRIPT ===
+=== Generate ===
+=== Plain0 ===
+'SmallCell.Shared.Plain0.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain0 PASS
+=== Plain1 ===
+'SmallCell.Shared.Plain1.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain1 PASS
+=== Plain2 ===
+'SmallCell.Shared.Plain2.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain2 PASS
+=== Plain3 ===
+'SmallCell.Shared.Plain3.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain3 PASS
+=== Plain4 ===
+'SmallCell.Shared.Plain4.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain4 PASS
+=== Plain5 ===
+'SmallCell.Shared.Plain5.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain5 PASS
+=== Plain6 ===
+'SmallCell.Shared.Plain6.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Plain6 PASS
+=== Pivot0 ===
+'SmallCell.Shared.Pivot0.deny0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pivot0 PASS
+=== Pivot1 ===
+'SmallCell.Shared.Pivot1.deny1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pivot1 PASS
+=== Pivot2 ===
+'SmallCell.Shared.Pivot2.deny2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pivot2 PASS

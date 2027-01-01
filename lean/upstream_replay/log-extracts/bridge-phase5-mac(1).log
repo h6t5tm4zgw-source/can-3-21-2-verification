@@ -1,0 +1,635 @@
+# Allow-listed extract from bridge-phase5-mac(1).log
+# Whole original SHA-256 ec40d51b71bfcea46da1682a1e31a26bdfe5b8a187936970ebb7b0dda44016a1
+=== Flat ===
+'SmallCell.Prices.Flat.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Flat PASS
+=== Minority ===
+'SmallCell.Prices.Flat.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Minority PASS
+=== TwelveRules ===
+'SmallCell.Prices.Twelve.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Twelve.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Twelve.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Twelve.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Twelve.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Twelve.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwelveRules PASS
+=== NineColor0 ===
+'SmallCell.Shared.NineColor0.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor0 PASS
+=== NineColor1 ===
+'SmallCell.Shared.NineColor1.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor1 PASS
+=== NineColor2 ===
+'SmallCell.Shared.NineColor2.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor2 PASS
+=== NineColor3 ===
+'SmallCell.Shared.NineColor3.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor3 PASS
+=== NineColor4 ===
+'SmallCell.Shared.NineColor4.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor4 PASS
+=== NineColor5 ===
+'SmallCell.Shared.NineColor5.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor5 PASS
+=== NineColor6 ===
+'SmallCell.Shared.NineColor6.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor6 PASS
+=== NineColor7 ===
+'SmallCell.Shared.NineColor7.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor7 PASS
+=== NineColor8 ===
+'SmallCell.Shared.NineColor8.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor8 PASS
+=== NineColor9 ===
+'SmallCell.Shared.NineColor9.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor9 PASS
+=== NineColor10 ===
+'SmallCell.Shared.NineColor10.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor10 PASS
+=== NineColor11 ===
+'SmallCell.Shared.NineColor11.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor11 PASS
+=== NineColor12 ===
+'SmallCell.Shared.NineColor12.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor12 PASS
+=== NineColor13 ===
+'SmallCell.Shared.NineColor13.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor13 PASS
+=== NineColor14 ===
+'SmallCell.Shared.NineColor14.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor14 PASS
+=== NineColor15 ===
+'SmallCell.Shared.NineColor15.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor15 PASS
+=== NineColor16 ===
+'SmallCell.Shared.NineColor16.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor16 PASS
+=== NineColor17 ===
+'SmallCell.Shared.NineColor17.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor17 PASS
+=== NineColor18 ===
+'SmallCell.Shared.NineColor18.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor18 PASS
+=== NineColor19 ===
+'SmallCell.Shared.NineColor19.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor19 PASS
+=== NineColor20 ===
+'SmallCell.Shared.NineColor20.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor20 PASS
+=== NineColor21 ===
+'SmallCell.Shared.NineColor21.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor21 PASS
+=== NineColor22 ===
+'SmallCell.Shared.NineColor22.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor22 PASS
+=== NineColor23 ===
+'SmallCell.Shared.NineColor23.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor23 PASS
+=== NineColor24 ===
+'SmallCell.Shared.NineColor24.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor24 PASS
+=== NineColor25 ===
+'SmallCell.Shared.NineColor25.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor25 PASS
+=== NineColor26 ===
+'SmallCell.Shared.NineColor26.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor26 PASS
+=== NineColor27 ===
+'SmallCell.Shared.NineColor27.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor27 PASS
+=== NineColor28 ===
+'SmallCell.Shared.NineColor28.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor28 PASS
+=== NineColor29 ===
+'SmallCell.Shared.NineColor29.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor29 PASS
+=== NineColor30 ===
+'SmallCell.Shared.NineColor30.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor30 PASS
+=== NineColor31 ===
+'SmallCell.Shared.NineColor31.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor31 PASS
+=== NineColor32 ===
+'SmallCell.Shared.NineColor32.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor32 PASS
+=== NineColor33 ===
+'SmallCell.Shared.NineColor33.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor33 PASS
+=== NineColor34 ===
+'SmallCell.Shared.NineColor34.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor34 PASS
+=== NineColor35 ===
+'SmallCell.Shared.NineColor35.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor35 PASS
+=== NineColor36 ===
+'SmallCell.Shared.NineColor36.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor36 PASS
+=== NineColor37 ===
+'SmallCell.Shared.NineColor37.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor37 PASS
+=== NineColor38 ===
+'SmallCell.Shared.NineColor38.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor38 PASS
+=== NineColor39 ===
+'SmallCell.Shared.NineColor39.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor39 PASS
+=== NineColor40 ===
+'SmallCell.Shared.NineColor40.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor40 PASS
+=== NineColor41 ===
+'SmallCell.Shared.NineColor41.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor41 PASS
+=== NineColor42 ===
+'SmallCell.Shared.NineColor42.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor42 PASS
+=== NineColor43 ===
+'SmallCell.Shared.NineColor43.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineColor43 PASS
+=== NineExtra0x0 ===
+'SmallCell.Shared.NineExtra0x0.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineExtra0x0 PASS
+=== TwelveG0x0 ===
+TwelveG0x0 PASS
+=== TwelveG0x1 ===
+TwelveG0x1 PASS
+=== TwelveG0x2 ===
+TwelveG0x2 PASS
+=== TwelveG0x3 ===
+TwelveG0x3 PASS
+=== TwelveG0x4 ===
+TwelveG0x4 PASS
+=== TwelveG0x5 ===
+TwelveG0x5 PASS
+=== TwelveG0x6 ===
+TwelveG0x6 PASS
+=== TwelveG0x7 ===
+TwelveG0x7 PASS
+=== TwelveG0x8 ===
+TwelveG0x8 PASS
+=== TwelveG0x9 ===
+TwelveG0x9 PASS
+=== TwelveG0x10 ===
+TwelveG0x10 PASS
+=== TwelveG0x11 ===
+TwelveG0x11 PASS
+=== TwelveG0x12 ===
+TwelveG0x12 PASS
+=== TwelveG0x13 ===
+TwelveG0x13 PASS
+=== TwelveG0x14 ===
+TwelveG0x14 PASS
+=== TwelveG0x15 ===
+TwelveG0x15 PASS
+=== TwelveG0x16 ===
+TwelveG0x16 PASS
+=== TwelveG0x17 ===
+TwelveG0x17 PASS
+=== TwelveG0x18 ===
+TwelveG0x18 PASS
+=== TwelveG0x19 ===
+TwelveG0x19 PASS
+=== TwelveG0x20 ===
+TwelveG0x20 PASS
+=== TwelveG0x21 ===
+TwelveG0x21 PASS
+=== TwelveG1x0 ===
+TwelveG1x0 PASS
+=== TwelveG1x1 ===
+TwelveG1x1 PASS
+=== TwelveG1x2 ===
+TwelveG1x2 PASS
+=== TwelveG1x3 ===
+TwelveG1x3 PASS
+=== TwelveG1x4 ===
+TwelveG1x4 PASS
+=== TwelveG1x5 ===
+TwelveG1x5 PASS
+=== TwelveG1x6 ===
+TwelveG1x6 PASS
+=== TwelveG1x7 ===
+TwelveG1x7 PASS
+=== TwelveG2x0 ===
+TwelveG2x0 PASS
+=== TwelveG2x1 ===
+TwelveG2x1 PASS
+=== TwelveG2x2 ===
+TwelveG2x2 PASS
+=== TwelveG2x3 ===
+TwelveG2x3 PASS
+=== TwelveG2x4 ===
+TwelveG2x4 PASS
+=== TwelveG2x5 ===
+TwelveG2x5 PASS
+=== TwelveG2x6 ===
+TwelveG2x6 PASS
+=== TwelveG3x0 ===
+TwelveG3x0 PASS
+=== TwelveG3x1 ===
+TwelveG3x1 PASS
+=== TwelveG3x2 ===
+TwelveG3x2 PASS
+=== TwelveG3x3 ===
+TwelveG3x3 PASS
+=== TwelveG4x0 ===
+TwelveG4x0 PASS
+=== TwelveG4x1 ===
+TwelveG4x1 PASS
+=== TwelveG4x2 ===
+TwelveG4x2 PASS
+=== TwelveG4x3 ===
+TwelveG4x3 PASS
+=== TwelveG4x4 ===
+TwelveG4x4 PASS
+=== TwelveG4x5 ===
+TwelveG4x5 PASS
+=== TwelveG4x6 ===
+TwelveG4x6 PASS
+=== TwelveG4x7 ===
+TwelveG4x7 PASS
+=== TwelveG4x8 ===
+TwelveG4x8 PASS
+=== NineExtra5x0 ===
+'SmallCell.Shared.NineExtra5x0.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineExtra5x0 PASS
+=== TwelveG5x0 ===
+TwelveG5x0 PASS
+=== TwelveG5x1 ===
+TwelveG5x1 PASS
+=== TwelveG5x2 ===
+TwelveG5x2 PASS
+=== TwelveG5x3 ===
+TwelveG5x3 PASS
+=== TwelveG5x4 ===
+TwelveG5x4 PASS
+=== TwelveG5x5 ===
+TwelveG5x5 PASS
+=== TwelveG5x6 ===
+TwelveG5x6 PASS
+=== TwelveG5x7 ===
+TwelveG5x7 PASS
+=== TwelveG5x8 ===
+TwelveG5x8 PASS
+=== TwelveG5x9 ===
+TwelveG5x9 PASS
+=== TwelveG5x10 ===
+TwelveG5x10 PASS
+=== TwelveG5x11 ===
+TwelveG5x11 PASS
+=== TwelveG5x12 ===
+TwelveG5x12 PASS
+=== TwelveG5x13 ===
+TwelveG5x13 PASS
+=== TwelveG5x14 ===
+TwelveG5x14 PASS
+=== TwelveG5x15 ===
+TwelveG5x15 PASS
+=== TwelveG5x16 ===
+TwelveG5x16 PASS
+=== TwelveG5x17 ===
+TwelveG5x17 PASS
+=== TwelveG5x18 ===
+TwelveG5x18 PASS
+=== TwelveG5x19 ===
+TwelveG5x19 PASS
+=== TwelveG5x20 ===
+TwelveG5x20 PASS
+=== TwelveG5x21 ===
+TwelveG5x21 PASS
+=== TwelveG6x0 ===
+TwelveG6x0 PASS
+=== TwelveG6x1 ===
+TwelveG6x1 PASS
+=== TwelveG6x2 ===
+TwelveG6x2 PASS
+=== TwelveG6x3 ===
+TwelveG6x3 PASS
+=== TwelveG6x4 ===
+TwelveG6x4 PASS
+=== TwelveG6x5 ===
+TwelveG6x5 PASS
+=== TwelveG6x6 ===
+TwelveG6x6 PASS
+=== TwelveG6x7 ===
+TwelveG6x7 PASS
+=== TwelveG6x8 ===
+TwelveG6x8 PASS
+=== TwelveG6x9 ===
+TwelveG6x9 PASS
+=== TwelveG6x10 ===
+TwelveG6x10 PASS
+=== TwelveG6x11 ===
+TwelveG6x11 PASS
+=== TwelveG6x12 ===
+TwelveG6x12 PASS
+=== TwelveG6x13 ===
+TwelveG6x13 PASS
+=== TwelveG6x14 ===
+TwelveG6x14 PASS
+=== TwelveG6x15 ===
+TwelveG6x15 PASS
+=== TwelveG6x16 ===
+TwelveG6x16 PASS
+=== TwelveG6x17 ===
+TwelveG6x17 PASS
+=== TwelveG6x18 ===
+TwelveG6x18 PASS
+=== TwelveG6x19 ===
+TwelveG6x19 PASS
+=== TwelveG6x20 ===
+TwelveG6x20 PASS
+=== TwelveG6x21 ===
+TwelveG6x21 PASS
+=== TwelveG6x22 ===
+TwelveG6x22 PASS
+=== TwelveG6x23 ===
+TwelveG6x23 PASS
+=== TwelveG6x24 ===
+TwelveG6x24 PASS
+=== TwelveG6x25 ===
+TwelveG6x25 PASS
+=== TwelveG6x26 ===
+TwelveG6x26 PASS
+=== TwelveG6x27 ===
+TwelveG6x27 PASS
+=== TwelveG6x28 ===
+TwelveG6x28 PASS
+=== TwelveG6x29 ===
+TwelveG6x29 PASS
+=== TwelveG6x30 ===
+TwelveG6x30 PASS
+=== TwelveG6x31 ===
+TwelveG6x31 PASS
+=== TwelveG6x32 ===
+TwelveG6x32 PASS
+=== TwelveG6x33 ===
+TwelveG6x33 PASS
+=== TwelveG6x34 ===
+TwelveG6x34 PASS
+=== TwelveG6x35 ===
+TwelveG6x35 PASS
+=== TwelveG6x36 ===
+TwelveG6x36 PASS
+=== TwelveG6x37 ===
+TwelveG6x37 PASS
+=== TwelveG6x38 ===
+TwelveG6x38 PASS
+=== TwelveG6x39 ===
+TwelveG6x39 PASS
+=== TwelveG6x40 ===
+TwelveG6x40 PASS
+=== TwelveG6x41 ===
+TwelveG6x41 PASS
+=== TwelveG6x42 ===
+TwelveG6x42 PASS
+=== TwelveG6x43 ===
+TwelveG6x43 PASS
+=== TwelveG6x44 ===
+TwelveG6x44 PASS
+=== TwelveG6x45 ===
+TwelveG6x45 PASS
+=== TwelveG6x46 ===
+TwelveG6x46 PASS
+=== TwelveG6x47 ===
+TwelveG6x47 PASS
+=== TwelveG6x48 ===
+TwelveG6x48 PASS
+=== TwelveG6x49 ===
+TwelveG6x49 PASS
+=== TwelveG6x50 ===
+TwelveG6x50 PASS
+=== TwelveG6x51 ===
+TwelveG6x51 PASS
+=== TwelveG6x52 ===
+TwelveG6x52 PASS
+=== TwelveG6x53 ===
+TwelveG6x53 PASS
+=== TwelveG6x54 ===
+TwelveG6x54 PASS
+=== TwelveG6x55 ===
+TwelveG6x55 PASS
+=== TwelveG6x56 ===
+TwelveG6x56 PASS
+=== TwelveG6x57 ===
+TwelveG6x57 PASS
+=== TwelveG7x0 ===
+TwelveG7x0 PASS
+=== TwelveG8x0 ===
+TwelveG8x0 PASS
+=== TwelveG8x1 ===
+TwelveG8x1 PASS
+=== TwelveG8x2 ===
+TwelveG8x2 PASS
+=== TwelveG8x3 ===
+TwelveG8x3 PASS
+=== TwelveG8x4 ===
+TwelveG8x4 PASS
+=== TwelveG8x5 ===
+TwelveG8x5 PASS
+=== TwelveG8x6 ===
+TwelveG8x6 PASS
+=== TwelveG8x7 ===
+TwelveG8x7 PASS
+=== TwelveG8x8 ===
+TwelveG8x8 PASS
+=== TwelveG8x9 ===
+TwelveG8x9 PASS
+=== TwelveG9x0 ===
+TwelveG9x0 PASS
+=== TwelveG9x1 ===
+TwelveG9x1 PASS
+=== TwelveG9x2 ===
+TwelveG9x2 PASS
+=== TwelveG9x3 ===
+TwelveG9x3 PASS
+=== TwelveG9x4 ===
+TwelveG9x4 PASS
+=== TwelveG9x5 ===
+TwelveG9x5 PASS
+=== TwelveG10x0 ===
+TwelveG10x0 PASS
+=== TwelveG10x1 ===
+TwelveG10x1 PASS
+=== TwelveG10x2 ===
+TwelveG10x2 PASS
+=== TwelveG10x3 ===
+TwelveG10x3 PASS
+=== TwelveG10x4 ===
+TwelveG10x4 PASS
+=== TwelveG10x5 ===
+TwelveG10x5 PASS
+=== TwelveG10x6 ===
+TwelveG10x6 PASS
+=== TwelveG10x7 ===
+TwelveG10x7 PASS
+=== TwelveG10x8 ===
+TwelveG10x8 PASS
+=== TwelveG10x9 ===
+TwelveG10x9 PASS
+=== TwelveG10x10 ===
+TwelveG10x10 PASS
+=== TwelveG10x11 ===
+TwelveG10x11 PASS
+=== TwelveG10x12 ===
+TwelveG10x12 PASS
+=== TwelveG10x13 ===
+TwelveG10x13 PASS
+=== TwelveG10x14 ===
+TwelveG10x14 PASS
+=== TwelveG10x15 ===
+TwelveG10x15 PASS
+=== TwelveG10x16 ===
+TwelveG10x16 PASS
+=== TwelveG10x17 ===
+TwelveG10x17 PASS
+=== TwelveG10x18 ===
+TwelveG10x18 PASS
+=== TwelveG10x19 ===
+TwelveG10x19 PASS
+=== TwelveG10x20 ===
+TwelveG10x20 PASS
+=== TwelveG10x21 ===
+TwelveG10x21 PASS
+=== TwelveG10x22 ===
+TwelveG10x22 PASS
+=== TwelveG10x23 ===
+TwelveG10x23 PASS
+=== TwelveG10x24 ===
+TwelveG10x24 PASS
+=== TwelveG10x25 ===
+TwelveG10x25 PASS
+=== TwelveG10x26 ===
+TwelveG10x26 PASS
+=== TwelveG10x27 ===
+TwelveG10x27 PASS
+=== TwelveG10x28 ===
+TwelveG10x28 PASS
+=== TwelveG10x29 ===
+TwelveG10x29 PASS
+=== TwelveG10x30 ===
+TwelveG10x30 PASS
+=== TwelveG10x31 ===
+TwelveG10x31 PASS
+=== TwelveG10x32 ===
+TwelveG10x32 PASS
+=== TwelveG10x33 ===
+TwelveG10x33 PASS
+=== TwelveG10x34 ===
+TwelveG10x34 PASS
+=== TwelveG10x35 ===
+TwelveG10x35 PASS
+=== TwelveG10x36 ===
+TwelveG10x36 PASS
+=== TwelveG10x37 ===
+TwelveG10x37 PASS
+=== TwelveG10x38 ===
+TwelveG10x38 PASS
+=== TwelveG10x39 ===
+TwelveG10x39 PASS
+=== TwelveG10x40 ===
+TwelveG10x40 PASS
+=== TwelveG10x41 ===
+TwelveG10x41 PASS
+=== TwelveG10x42 ===
+TwelveG10x42 PASS
+=== TwelveG10x43 ===
+TwelveG10x43 PASS
+=== TwelveG10x44 ===
+TwelveG10x44 PASS
+=== TwelveG10x45 ===
+TwelveG10x45 PASS
+=== TwelveG10x46 ===
+TwelveG10x46 PASS
+=== TwelveG10x47 ===
+TwelveG10x47 PASS
+=== TwelveG10x48 ===
+TwelveG10x48 PASS
+=== TwelveG10x49 ===
+TwelveG10x49 PASS
+=== TwelveG10x50 ===
+TwelveG10x50 PASS
+=== TwelveG10x51 ===
+TwelveG10x51 PASS
+=== TwelveG10x52 ===
+TwelveG10x52 PASS
+=== TwelveG10x53 ===
+TwelveG10x53 PASS
+=== TwelveG10x54 ===
+TwelveG10x54 PASS
+=== TwelveG10x55 ===
+TwelveG10x55 PASS
+=== TwelveG10x56 ===
+TwelveG10x56 PASS
+=== TwelveG10x57 ===
+TwelveG10x57 PASS
+=== TwelveG10x58 ===
+TwelveG10x58 PASS
+=== TwelveG10x59 ===
+TwelveG10x59 PASS
+=== TwelveG10x60 ===
+TwelveG10x60 PASS
+=== TwelveG10x61 ===
+TwelveG10x61 PASS
+=== TwelveG10x62 ===
+TwelveG10x62 PASS
+=== TwelveG10x63 ===
+TwelveG10x63 PASS
+=== TwelveG10x64 ===
+TwelveG10x64 PASS
+=== TwelveG10x65 ===
+TwelveG10x65 PASS
+=== TwelveG10x66 ===
+TwelveG10x66 PASS
+=== TwelveG10x67 ===
+TwelveG10x67 PASS
+=== TwelveG10x68 ===
+TwelveG10x68 PASS
+=== TwelveG10x69 ===
+TwelveG10x69 PASS
+=== TwelveG10x70 ===
+TwelveG10x70 PASS
+=== TwelveG10x71 ===
+TwelveG10x71 PASS
+=== TwelveG10x72 ===
+TwelveG10x72 PASS
+=== TwelveG10x73 ===
+TwelveG10x73 PASS
+=== TwelveG10x74 ===
+TwelveG10x74 PASS
+=== TwelveG10x75 ===
+TwelveG10x75 PASS
+=== TwelveG10x76 ===
+TwelveG10x76 PASS
+=== TwelveG10x77 ===
+TwelveG10x77 PASS
+=== TwelveG10x78 ===
+TwelveG10x78 PASS
+=== TwelveG10x79 ===
+TwelveG10x79 PASS
+=== TwelveG10x80 ===
+TwelveG10x80 PASS
+=== TwelveG10x81 ===
+TwelveG10x81 PASS
+=== TwelveG10x82 ===
+TwelveG10x82 PASS
+=== TwelveG10x83 ===
+TwelveG10x83 PASS
+=== TwelveG10x84 ===
+TwelveG10x84 PASS
+=== TwelveG10x85 ===
+TwelveG10x85 PASS
+=== TwelveG10x86 ===
+TwelveG10x86 PASS
+=== TwelveG10x87 ===
+TwelveG10x87 PASS
+=== TwelveG10x88 ===
+TwelveG10x88 PASS
+=== TwelveG10x89 ===
+TwelveG10x89 PASS
+=== TwelveG10x90 ===
+TwelveG10x90 PASS
+=== TwelveG10x91 ===
+TwelveG10x91 PASS
+=== TwelveCases ===
+'SmallCell.Prices.Twelve.N9.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwelveCases PASS

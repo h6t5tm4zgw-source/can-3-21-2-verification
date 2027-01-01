@@ -1,0 +1,8 @@
+# Allow-listed extract from slot-matching-resume.log
+# Whole original SHA-256 b8d921ee23c5522e6eafb15b2d190112da06e53ceb946e7b4892fc610ac3567b
+=== Slot ===
+'SmallCell.Slot.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slot PASS
+=== Matching ===
+'SmallCell.Slot.deny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matching PASS

@@ -1,0 +1,5 @@
+'CANRelease.restrictColumns' does not depend on any axioms
+'CANRelease.duplicateRows' depends on axioms: [propext]
+'CANRelease.nonemptyRows21' does not depend on any axioms
+'CANRelease.lower21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CANRelease.minimaFromEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

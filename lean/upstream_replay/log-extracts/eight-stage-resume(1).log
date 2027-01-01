@@ -1,0 +1,37 @@
+# Allow-listed extract from eight-stage-resume(1).log
+# Whole original SHA-256 cc6f588242c131d3057a447d7677ca33ce3e07f0aa15aa9691d44d0afc557ab4
+=== SharedCheck ===
+'SmallCell.Shared.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharedCheck PASS
+=== Hard0 ===
+'SmallCell.Shared.deny0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard0 PASS
+=== Hard1 ===
+'SmallCell.Shared.deny1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard1 PASS
+=== Hard2 ===
+'SmallCell.Shared.deny2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard2 PASS
+=== Hard3 ===
+'SmallCell.Shared.deny3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard3 PASS
+=== Hard4 ===
+'SmallCell.Shared.deny4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard4 PASS
+=== Hard5 ===
+'SmallCell.Shared.deny5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard5 PASS
+=== Hard6 ===
+'SmallCell.Shared.deny6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard6 PASS
+=== Hard7 ===
+'SmallCell.Shared.deny7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard7 PASS
+=== Hard8 ===
+'SmallCell.Shared.deny8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard8 PASS
+=== Hard9 ===
+'SmallCell.Shared.deny9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard9 PASS
+=== Slot ===
+[redacted error] Mathlib.Combinatorics.Pigeonhole object unavailable; recovered in subsequent Slot/Matching log

@@ -1,0 +1,3 @@
+'CANRelease.upperCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CANRelease.upper22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CANRelease.conditionalMinimum19' depends on axioms: [propext, Classical.choice, Quot.sound]

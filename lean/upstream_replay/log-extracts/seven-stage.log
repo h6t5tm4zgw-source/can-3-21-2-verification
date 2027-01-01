@@ -1,0 +1,75 @@
+# Allow-listed extract from seven-stage.log
+# Whole original SHA-256 bd5fbe043b993a5b637bcd25312510db46ec422d881cbd11252247540f9946eb
+=== NineBound ===
+'SmallCell.Prices.complete_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineBound PASS
+=== StarPrice ===
+'SmallCell.Prices.StarPrice.shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarPrice PASS
+=== StarSpread ===
+'SmallCell.Prices.StarPrice.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.StarPrice.hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarSpread PASS
+=== DualCheck ===
+'SmallCell.Prices.Frequency.dual0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.residual1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.residual6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.residual7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.residual20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.dual23' depends on axioms: [propext, Classical.choice, Quot.sound]
+DualCheck PASS
+=== Reach ===
+'SmallCell.Prices.Frequency.case0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reach PASS
+=== SixTransfer ===
+'SmallCell.Prices.Frequency.countEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Frequency.six_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+SixTransfer PASS
+=== Shared ===
+'SmallCell.Shared.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shared PASS
+=== Conditional ===
+'SmallCell.Shared.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conditional PASS
+=== DirtyMore ===
+'SmallCell.Prices.Dirty.inside_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Dirty.private_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Dirty.restrict_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+DirtyMore PASS
+=== DirtyInside ===
+'SmallCell.Prices.Dirty.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+DirtyInside PASS
+=== DirtyClasses ===
+'SmallCell.Prices.Dirty.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+DirtyClasses PASS
+=== Internal ===
+'SmallCell.Prices.Dirty.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Internal PASS
+=== Opposite ===
+'SmallCell.Prices.Dirty.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Opposite PASS
+=== Incident ===
+'SmallCell.Prices.Dirty.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+Incident PASS

@@ -1,0 +1,69 @@
+# Allow-listed extract from bridge-phase2-mac.log
+# Whole original SHA-256 eef5527d335215e0fb5ccefe4817ab9ca0cd1c7dd8d3989dbd22b6c2b3a11843
+=== SevenRules ===
+'SmallCell.Prices.Seven.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+SevenRules PASS
+=== SevenCases ===
+'SmallCell.Prices.Seven.case0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SevenCases PASS
+=== Center ===
+'SmallCell.Shared.Center.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Center PASS
+=== FanRules ===
+'SmallCell.Prices.Fan7.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan8.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan8.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan8.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan8.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+FanRules PASS
+=== Fans ===
+'SmallCell.Prices.Fan7.U8.h0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.U9.h0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.U10.h0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan7.Leaf.h0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Fan8.Hub.h0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fans PASS
+=== StarFrame ===
+'SmallCell.Prices.Spokes.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarFrame PASS
+=== StarSeven ===
+'SmallCell.Prices.Spokes.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Spokes.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarSeven PASS
+=== StarHub ===
+'SmallCell.Prices.Spokes.hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarHub PASS
+=== StarClose ===
+'SmallCell.Prices.Spokes.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+StarClose PASS
+=== Frobenius ===
+'SmallCell.Prices.Split.frobenius_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frobenius PASS
+=== Refund ===
+'SmallCell.Prices.tail_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Refund PASS
+=== Surplus ===
+'SmallCell.Shared.Surplus.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Surplus PASS
+=== LocalMargin ===
+'SmallCell.Prices.thin_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalMargin PASS
+=== FourRules ===
+'SmallCell.Prices.Four.demand_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Four.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Four.allow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Four.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Four.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Four.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourRules PASS
+=== OffSlot ===
+'SmallCell.Slot.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+OffSlot PASS
+=== OffCases ===
+'SmallCell.Shared.Off.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Slot.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+OffCases PASS

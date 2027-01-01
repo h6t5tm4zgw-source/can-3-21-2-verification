@@ -1,0 +1,274 @@
+# Allow-listed extract from bridge-phase1-mac.log
+# Whole original SHA-256 54593104848384aea2c45489420b66a140974654c5cf3fadf527bc1c5c7ddbbe
+=== Generate ===
+=== Book ===
+'SmallCell.Prices.LocalSix.case0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Book PASS
+=== FourTails ===
+'SmallCell.Prices.LocalSix.four_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourTails PASS
+=== ThinSix ===
+'SmallCell.Prices.LocalSix.split_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThinSix PASS
+=== TailSlice ===
+'SmallCell.Prices.LocalSix.narrow_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+TailSlice PASS
+=== TailPivot ===
+'SmallCell.Prices.LocalSix.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.LocalSix.on_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+TailPivot PASS
+=== TailFour ===
+'SmallCell.Prices.LocalSix.tail_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.LocalSix.tail_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+TailFour PASS
+=== TailShape ===
+'SmallCell.Prices.LocalSix.tail_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+TailShape PASS
+=== TailWeight ===
+'SmallCell.Prices.LocalSix.four_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+TailWeight PASS
+=== Generate ===
+=== ExtraBase0 ===
+'SmallCell.Shared.ExtraBase0.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase0 PASS
+=== ExtraBase1 ===
+'SmallCell.Shared.ExtraBase1.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase1 PASS
+=== ExtraBase2 ===
+'SmallCell.Shared.ExtraBase2.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase2 PASS
+=== ExtraBase3 ===
+'SmallCell.Shared.ExtraBase3.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase3 PASS
+=== ExtraBase4 ===
+'SmallCell.Shared.ExtraBase4.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase4 PASS
+=== ExtraBase5 ===
+'SmallCell.Shared.ExtraBase5.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase5 PASS
+=== ExtraBase6 ===
+'SmallCell.Shared.ExtraBase6.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase6 PASS
+=== ExtraBase7 ===
+'SmallCell.Shared.ExtraBase7.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase7 PASS
+=== ExtraBase8 ===
+'SmallCell.Shared.ExtraBase8.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase8 PASS
+=== ExtraBase9 ===
+'SmallCell.Shared.ExtraBase9.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase9 PASS
+=== ExtraBase10 ===
+'SmallCell.Shared.ExtraBase10.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase10 PASS
+=== ExtraBase11 ===
+'SmallCell.Shared.ExtraBase11.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase11 PASS
+=== ExtraBase12 ===
+'SmallCell.Shared.ExtraBase12.clear_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraBase12 PASS
+=== ExtraHard0 ===
+'SmallCell.Shared.ExtraHard0.deny0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraHard0 PASS
+=== ExtraHard1 ===
+'SmallCell.Shared.ExtraHard1.deny1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraHard1 PASS
+=== ExtraHard2 ===
+'SmallCell.Shared.ExtraHard2.deny2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExtraHard2 PASS
+=== Generate ===
+=== Box0x0 ===
+'SmallCell.Prices.Box.b0_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box0x0 PASS
+=== Box1x0 ===
+Box1x0 PASS
+=== Box1x1 ===
+'SmallCell.Prices.Box.b1_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box1x1 PASS
+=== Box2x0 ===
+Box2x0 PASS
+=== Box2x1 ===
+Box2x1 PASS
+=== Box2x2 ===
+Box2x2 PASS
+=== Box2x3 ===
+Box2x3 PASS
+=== Box2x4 ===
+'SmallCell.Prices.Box.b2_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box2x4 PASS
+=== Box3x0 ===
+Box3x0 PASS
+=== Box3x1 ===
+'SmallCell.Prices.Box.b3_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box3x1 PASS
+=== Box4x0 ===
+'SmallCell.Prices.Box.b4_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box4x0 PASS
+=== Box5x0 ===
+Box5x0 PASS
+=== Box5x1 ===
+Box5x1 PASS
+=== Box5x2 ===
+Box5x2 PASS
+=== Box5x3 ===
+'SmallCell.Prices.Box.b5_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box5x3 PASS
+=== Box6x0 ===
+'SmallCell.Prices.Box.b6_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box6x0 PASS
+=== Box7x0 ===
+Box7x0 PASS
+=== Box7x1 ===
+'SmallCell.Prices.Box.b7_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box7x1 PASS
+=== Box8x0 ===
+Box8x0 PASS
+=== Box8x1 ===
+'SmallCell.Prices.Box.b8_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box8x1 PASS
+=== Box9x0 ===
+'SmallCell.Prices.Box.b9_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box9x0 PASS
+=== Box10x0 ===
+'SmallCell.Prices.Box.b10_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box10x0 PASS
+=== Box11x0 ===
+Box11x0 PASS
+=== Box11x1 ===
+Box11x1 PASS
+=== Box11x2 ===
+'SmallCell.Prices.Box.b11_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box11x2 PASS
+=== Box12x0 ===
+'SmallCell.Prices.Box.b12_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box12x0 PASS
+=== Box13x0 ===
+Box13x0 PASS
+=== Box13x1 ===
+'SmallCell.Prices.Box.b13_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box13x1 PASS
+=== Box14x0 ===
+Box14x0 PASS
+=== Box14x1 ===
+'SmallCell.Prices.Box.b14_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box14x1 PASS
+=== Box15x0 ===
+Box15x0 PASS
+=== Box15x1 ===
+Box15x1 PASS
+=== Box15x2 ===
+Box15x2 PASS
+=== Box15x3 ===
+Box15x3 PASS
+=== Box15x4 ===
+Box15x4 PASS
+=== Box15x5 ===
+Box15x5 PASS
+=== Box15x6 ===
+Box15x6 PASS
+=== Box15x7 ===
+Box15x7 PASS
+=== Box15x8 ===
+Box15x8 PASS
+=== Box15x9 ===
+Box15x9 PASS
+=== Box15x10 ===
+Box15x10 PASS
+=== Box15x11 ===
+Box15x11 PASS
+=== Box15x12 ===
+Box15x12 PASS
+=== Box15x13 ===
+Box15x13 PASS
+=== Box15x14 ===
+Box15x14 PASS
+=== Box15x15 ===
+Box15x15 PASS
+=== Box15x16 ===
+Box15x16 PASS
+=== Box15x17 ===
+Box15x17 PASS
+=== Box15x18 ===
+Box15x18 PASS
+=== Box15x19 ===
+Box15x19 PASS
+=== Box15x20 ===
+'SmallCell.Prices.Box.b15_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box15x20 PASS
+=== Box16x0 ===
+Box16x0 PASS
+=== Box16x1 ===
+Box16x1 PASS
+=== Box16x2 ===
+Box16x2 PASS
+=== Box16x3 ===
+Box16x3 PASS
+=== Box16x4 ===
+Box16x4 PASS
+=== Box16x5 ===
+Box16x5 PASS
+=== Box16x6 ===
+Box16x6 PASS
+=== Box16x7 ===
+Box16x7 PASS
+=== Box16x8 ===
+'SmallCell.Prices.Box.b16_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box16x8 PASS
+=== Box17x0 ===
+'SmallCell.Prices.Box.b17_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box17x0 PASS
+=== Box18x0 ===
+Box18x0 PASS
+=== Box18x1 ===
+Box18x1 PASS
+=== Box18x2 ===
+Box18x2 PASS
+=== Box18x3 ===
+'SmallCell.Prices.Box.b18_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box18x3 PASS
+=== Box19x0 ===
+'SmallCell.Prices.Box.b19_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box19x0 PASS
+=== Box20x0 ===
+'SmallCell.Prices.Box.b20_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box20x0 PASS
+=== Box21x0 ===
+Box21x0 PASS
+=== Box21x1 ===
+'SmallCell.Prices.Box.b21_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box21x1 PASS
+=== Box22x0 ===
+'SmallCell.Prices.Box.b22_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box22x0 PASS
+=== Box23x0 ===
+Box23x0 PASS
+=== Box23x1 ===
+Box23x1 PASS
+=== Box23x2 ===
+Box23x2 PASS
+=== Box23x3 ===
+Box23x3 PASS
+=== Box23x4 ===
+Box23x4 PASS
+=== Box23x5 ===
+Box23x5 PASS
+=== Box23x6 ===
+Box23x6 PASS
+=== Box23x7 ===
+Box23x7 PASS
+=== Box23x8 ===
+Box23x8 PASS
+=== Box23x9 ===
+Box23x9 PASS
+=== Box23x10 ===
+Box23x10 PASS
+=== Box23x11 ===
+'SmallCell.Prices.Box.b23_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box23x11 PASS
+=== Box24x0 ===
+'SmallCell.Prices.Box.b24_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Box24x0 PASS
+=== BoxProof ===
+'SmallCell.Prices.Box.N8.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallCell.Prices.Box.N9.g0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+BoxProof PASS

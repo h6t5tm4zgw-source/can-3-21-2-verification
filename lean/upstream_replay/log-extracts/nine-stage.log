@@ -1,0 +1,28 @@
+# Allow-listed extract from nine-stage.log
+# Whole original SHA-256 29be0291d63e2159fa0fb6e8201ce711eb993103a0f49534ff5c006345cf076d
+NineRules PASS
+=== NineEnd0 ===
+NineEnd0 PASS
+=== NineEnd1 ===
+NineEnd1 PASS
+=== NineEnd2 ===
+NineEnd2 PASS
+=== NineEnd3 ===
+NineEnd3 PASS
+=== NineEnd4 ===
+NineEnd4 PASS
+=== NineEnd5 ===
+NineEnd5 PASS
+=== NineEnd6 ===
+NineEnd6 PASS
+=== NineEnd7 ===
+NineEnd7 PASS
+=== NineEnd8 ===
+NineEnd8 PASS
+=== NineEnd9 ===
+NineEnd9 PASS
+=== NineEnd10 ===
+NineEnd10 PASS
+=== NineCases ===
+'SmallCell.Prices.Nine.case0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+NineCases PASS
