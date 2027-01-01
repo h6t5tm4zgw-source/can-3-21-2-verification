@@ -1,0 +1,16 @@
+{
+  "verified": 2668,
+  "all_zero": true,
+  "unknown": 0,
+  "duplicate": 0,
+  "missing": 0,
+  "all_candidate_counts_match": true,
+  "first_nodes": 8354990,
+  "second_nodes": 33024357,
+  "max_second_nodes": 574639,
+  "width_counts": {
+    "7": 2292,
+    "8": 375,
+    "6": 1
+  }
+}
