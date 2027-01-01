@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If using this work, cite this verification report and the cited original proofs."
+title: "Complementary Computational Verification and Formal Proof Replay for Binary Strength-Three Covering Arrays at Widths 21 and 22"
+authors:
+  - name: "Anonymous independent AI-assisted research"
+version: "2.0"
+type: software
+abstract: "Complementary verification, not a priority claim. Unconditional Lean proof by Siddharth Ravi; staged independent replay and additional computational checks."
+references:
+  - type: generic
+    title: "CAN(3,21,2) = CAN(3,22,2) = 19: paper and Lean 4 proof"
+    authors:
+      - family-names: Ravi
+        given-names: Siddharth
+    url: "https://github.com/lefttosolve2/open-math-agents/issues/422331"
+  - type: generic
+    title: "Computational lower bound, public pull request 423109"
+    authors:
+      - name: "CommanderCRM"
+    url: "https://github.com/lefttosolve2/open-math-agents/pull/423109"

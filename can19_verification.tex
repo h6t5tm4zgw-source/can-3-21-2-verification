@@ -1,0 +1,380 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Complementary Computational Verification and Formal Proof Replay for Binary Strength-Three Covering Arrays at Widths 21 and 22},pdfauthor={Anonymous independent AI-assisted research}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newcommand{\CA}{\operatorname{CA}}
+\newcommand{\CAN}{\operatorname{CAN}}
+\title{Complementary Computational Verification and Formal Proof Replay for\\
+Binary Strength-Three Covering Arrays at Widths 21 and 22}
+\author{Anonymous independent AI-assisted research}
+\date{1 January 2027\quad Technical report, version 2.0 (verification report)}
+\begin{document}
+\maketitle
+\begin{abstract}
+The binary strength-three covering-array parameter investigated in this study is the minimum number of rows for 21 columns. Two public
+computational arguments posted on 31 December 2026 claim that the value
+is 19. We independently replayed both arguments and their stated
+controls. We also combined a cited marked-pair reduction with previously
+verified restrictions on two-, four-, and five-column projections and
+implemented two further exact extension searches. Of the 11,230 necessary
+marked-pair starting classes, our projection restrictions exclude 8,562
+without extension search; both implementations exclude all 2,668
+remaining classes, with identical candidate-domain cardinalities and no
+cutoffs. Independently checked 19-row witnesses exist at widths 21 and
+22. These results support the computer-assisted conclusion
+$\CAN(3,21,2)=\CAN(3,22,2)=19$. We additionally reproduced the
+published Lean 4 proof by Ravi in a staged macOS build from the
+corrected archive, reaching its unconditional final theorem with only
+the three standard logical axioms. This is complementary verification
+and an independent replay of an existing formal proof, not a priority
+claim or a full Lean formalization of our own hybrid search.
+\end{abstract}
+\section{Problem and scope}
+A binary covering array $\CA(n;t,k,2)$ is an $n\times k$ matrix $A$ over
+$\{0,1\}$ such that the projection to every set of $t$ distinct
+columns contains every binary word of length $t$. Repeated rows are
+allowed. Define
+\[
+ \CAN(t,k,2)=\min\{n:\CA(n;t,k,2)\text{ exists}\}.
+\]
+For $t=3$ and $k=21$, the target is to decide whether an $18\times21$
+array exists. A 19-row construction at width 22 is known from
+Chateauneuf--Kreher doubling; deleting a column yields the width-21
+construction. The lower bound 18 follows from the known width-20 value
+\cite{hiess,ck,smolen}.
+
+The goals of this report are: (i) document the structural reduction and
+final-stage algorithms used in this study, (ii) identify the exact
+boundary between checked computation and external proof premises,
+(iii) preserve a reproducible record of the two public proof replays and
+our additional verification, and (iv) avoid misattributing earlier
+mathematical results. We have not submitted this report for peer review. This manuscript documents the verification and does not claim publication or peer review.
+\section{Known witnesses and the monotonicity argument}
+Let $U$ denote the public 19-row, 22-column array credited by the
+covering-array table to Chateauneuf--Kreher doubling \cite{smolen}.
+We independently enumerated every unordered triple of columns of $U$
+and checked its eight binary patterns. The width-21 restriction passed 1,330 column triples (10,640 conditions).
+The width-22 array passed 1,540 column triples (12,320 conditions).
+
+\begin{proposition}[Monotonicity composition]
+If no $\CA(18;3,21,2)$ exists and a $\CA(19;3,22,2)$ exists, then
+$\CAN(3,21,2)=\CAN(3,22,2)=19$.
+\end{proposition}
+\begin{proof}
+Deleting columns preserves coverage on the remaining triples. Duplicating
+rows preserves coverage. Thus any smaller-row witness at width 21 could
+be padded to 18 rows, and any width-22 witness of at most 18 rows could
+be restricted to width 21 and padded. Both contradict the lower
+hypothesis. The upper hypothesis supplies both 19-row witnesses.
+\end{proof}
+The packaged Lean logical-composition theorem formalizes this argument
+with an explicit nonexistence premise, rather than replacing that premise
+by an unchecked axiom.
+\section{Previously verified projection restrictions}
+In the original search, we assumed a putative $18\times21$ array and
+classified its four-column root projections up to row permutations,
+column permutations and independent complementation of columns. For a
+projection $B$, let $h_B:\{0,1\}^s\to\mathbb{N}$ be the histogram of
+row words in its $s$ columns. A signed column permutation acts on the
+histogram; the orbit is an equivalence class. The master four-column
+catalogue has 2732 classes under the previously stated starting
+conditions. A labelled five-column extension is counted relative to
+each four-column root. This is a search-space metric, not a count of
+complete arrays.
+
+The restrictions used by our final-stage solver are:
+\begin{enumerate}
+\item all column weights lie in $\{8,9,10\}$;
+\item every two-column cell has at least three rows;
+\item the multiset of two-column cell sizes is never $\{3,5,5,5\}$;
+\item every four-column histogram belongs to the retained orbit
+catalogue, and no five-column histogram belongs to the retained
+forbidden-orbit table.
+\end{enumerate}
+The column-weight bound follows from strength-two coverage on either
+side of every column: the supports of the 40 literals on that side
+form an antichain, and the maximum antichain on seven points has size
+35. The two-cell exclusion was independently audited during the project
+and is also a consequence of the cited Ravi proof \cite{ravi}.
+
+The third restriction was developed in our earlier computation. For
+a pair with cells $P,Q,R,S$ of sizes $3,5,5,5$, orient each of the other
+19 columns to have a singleton support on $P$. This divides the
+columns into three groups. The largest has size $m\geq7$;
+the supports on $Q$ and $R$ impose five-point antichain restrictions.
+Cases $m=10,9,8$ were exhausted in earlier checkpoints. For $m=7$, six
+of 17 canonical families were excluded by width restrictions, leaving
+11 families and 66 unordered family pairs. The partition into 49
+previously checked pairs and 17 additional pairs was validated. For the
+remaining 17 pairs, two exact implementations covered all 78 intervals,
+with 7,641 first-group mapping orbits, 15,067,761 valid first-group
+leaves and 2,095,080 exclusions by necessary bipartite core conditions.
+No completion survived. With the outer restriction removed,
+15,096,573 valid leaves and the 79 cases surviving the primary
+six-column stage provided an additional cross-check. These were
+compared with the independent Work exploration; its full final
+output was not used as substitute evidence.
+
+Applying the $(3,5,5,5)$ restriction to the old classification reduced
+31,456,527 candidate extensions to 12,665,339, with mandatory roots
+195 to 114. The initial 34,273,713 extensions were thus reduced by
+63.04649\%. The last state of this old classification contained
+12,609,232 extensions, 1,247 retained four-column roots and 109
+mandatory roots. The restrictions in the final proof input reflect
+the prior audited state (CP313). They are not independently proved by
+the final ZIP alone; a complete publication of the underlying
+certificate ledger would require reconstruction and review of the
+earlier dependencies, including the full upstream exclusion proofs.
+
+\section{Public marked-pair reduction}
+The public argument at fixed commit
+\texttt{47575a669d902319f41a4594aeb8712a21ed5166} \cite{commander}
+uses a necessary property of row pairs, originally developed by
+participants on the public research board. For two distinct indexed
+rows at distance $d$, orient the $21-d$ agreeing columns so that
+both rows carry one. Each three-row cell containing the pair gives
+an edge between two agreeing columns; its third row has precisely
+these two marks among the agreeing columns. Distinct edges have
+distinct private third rows. The three row distances within a
+three-row cell sum to 38. Weighted inequalities for the row-distance
+and cell counts force an overloaded row pair. The cited proof
+reduces these cases to projection cores of widths five through eight,
+including specific marked-graph types. We rely on that reduction,
+not on a novel proof of its statement.
+
+We downloaded 59 source files at the pinned commit and verified their
+Git object hashes. The proof replay and the separate projection
+comparison completed successfully. The independent generation
+comparison matched 3,665,262 raw records and 20,107 canonical
+projections by an explicit bijection. Of these, 11,230 require
+extension tests; the reference replay performed 17,341 subproblems and
+3,223,054 recursive calls, with no completion or cutoff.
+The positive control reconstructed an $18\times20$ array and checked
+all 9,120 strength-three conditions.
+The paper by Ravi \cite{ravi} uses a related marked-edge idea but a
+different counting argument and exhaustive program. Its corrected
+published ZIP matched the author's SHA-256. The independent full C++
+replay reproduced 10,142 starts, 14,369 tests and 137,162,497
+recursive calls, with no completion. Its 12-column positive controls
+also passed. These two public replays corroborate the lower bound
+independently of our hybrid search. They do not establish priority for
+our contribution.
+
+\section{Hybrid verification using prior restrictions}
+\subsection{Direct projection exclusion}
+For each of the 11,230 selected cores, inspect all its two-column
+histograms, all four-column histograms, and all five-column histograms
+relative to the restrictions in Section 3. Evaluate the predicates
+in the stated order and record a witness subset of columns upon
+exclusion. The retained four-column input is the complete catalogue
+minus the prior banned-class list; the forbidden five-column input
+is the final active prior list. Their labelled orbit sets are
+constructed by expanding all signed permutations.
+
+Two independent programs, one in C++ and another computing direct row
+tuples in Python, reproduced the same class ID, width, disposition and
+valid exclusion witness for all 11,230 classes:
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+First applicable restriction & Excluded classes\\
+\midrule
+Two-column cell size below 3 & 1,776\\
+Cell multiset $(3,5,5,5)$ & 6,476\\
+Forbidden four-column projection & 290\\
+Forbidden five-column projection & 20\\
+\midrule
+Total excluded & 8,562\\
+Remaining & 2,668\\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a reduction of $8562/11230\simeq76.24\%$ within the
+public marked-pair starting space, not an additional percentage to
+add to the old four-root classification. The remaining widths are
+one class of width 6, 2,292 of width 7, and 375 of width 8.
+
+\subsection{Candidate domains and extension graph}
+Let the fixed core have width $k$, its two marked rows last, and its
+columns $a_1,\ldots,a_k$ encoded as 18-bit masks. Complement each
+extra column so the final marked row is zero. Enumerate each such
+mask with weight 8, 9 or 10. Require all the two-column restrictions
+between that mask and each anchor, triple coverage with every pair
+of anchors, allowed four-column histograms with every triple of
+anchors, and absence of the active forbidden five-column histograms
+with every quadruple of anchors. In width 5 or 6 all extra columns
+must split the marked pair; in width 7 or 8 no more than $9-k$
+additional agreements may occur. These are necessary conditions
+from the cited marked-pair case reduction.
+
+Construct a graph on the retained masks. Put an edge between $x,y$
+only if their two-column histogram obeys the restrictions, every
+triple $(x,y,a_i)$ covers all eight patterns and every quadruple
+$(x,y,a_i,a_j)$ is allowed. In any full completion its $21-k$ extra
+columns are a clique in this graph. In addition, every triple of extra
+columns must cover all eight patterns, and the agreement-count bound
+must hold. These necessary conditions define the exact extension
+subproblem we exhaust. Imposing only necessary conditions, possibly
+omitting some others, cannot create a false negative.
+
+\subsection{Exhaustiveness of the two extension routines}
+The first routine scans the entire set of 17-free-bit masks and
+constructs histograms using precomputed cell masks. The second
+enumerates fixed-weight masks by a combination iterator, constructs
+histograms with interleaved bit ordering, and constructs a separate
+extension graph. The signed-permutation invariance makes the two
+histogram encodings equivalent. Their domains were compared by
+class ID and cardinality after computation.
+
+For completeness of branch-and-bound, a collection of $r-1$
+independent vertex sets cannot contain an $r$-clique. The first
+solver uses a greedy proper colouring of the current candidate graph
+and visits the reverse colour order, pruning when the colour bound is
+smaller than the remaining clique requirement. The second removes
+$r-1$ dynamically valid independent sets from a temporary copy and
+branches on each vertex in the remainder. The latter uses pair
+compatibility conditioned on the already selected columns. In each
+branch it removes the chosen vertex from later siblings, intersects
+with its valid neighbours, and enforces all newly introduced
+three-extra-column tests. If a full completion exists then its
+unselected vertices survive some branch, by induction on the number
+of extra columns still required. An agreement-count overflow or a
+lack of sufficiently many candidates rules out the branch. A
+computational limit produces the distinct status UNKNOWN and is not
+accepted as an exclusion.
+
+\section{Results and reproducibility checks}
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Measure & Implementation 1 & Implementation 2\\
+\midrule
+Starting class IDs & 2668 & 2668\\
+Cases ending ZERO & 2668 & 2668\\
+Recursive calls & 8,354,990 & 33,024,357\\
+Missing / duplicate IDs & 0 / 0 & 0 / 0\\
+Unresolved / solutions & 0 / 0 & 0 / 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+All 2,668 domain cardinalities agreed class-by-class. The two
+independent final searches used a combined 41,379,347 recursive
+calls. Together with the 8,562 directly excluded starting classes,
+this accounts for all 11,230 necessary public starting classes.
+The independent direct-exclusion programs also agreed on the
+witnesses used for exclusion. On the stated marked-pair reduction
+and prior restriction lemmas, this completes the hybrid
+computer-assisted nonexistence argument.
+
+These counts are replay diagnostics; neither count equality nor
+hash equality is a mathematical proof of a reduction's soundness.
+The mathematical reductions and complete enumerations must be
+checked too. The separately reproduced public arguments provide
+additional evidence, not a substitute for an explicit description of
+our dependencies.
+
+\section{Formal verification: two distinct routes}
+\subsection{Our partial formalization}
+The accompanying original Lean files check eight finite arithmetic
+inequalities, the concrete 19-by-22 upper witness, and the logical
+composition argument. The latter still takes the nonexistence of an
+18-by-21 array as a premise. These files were checked in Lean
+4.38.0-rc2. Their conditional theorem is not a complete formalization
+of our hybrid search. Earlier finite orbit computations using
+\texttt{native\_decide} are distinguished from ordinary kernel-checked
+\texttt{decide} proofs.
+
+\subsection{Independent replay of the public full formal proof}
+We separately replayed the formal proof of Ravi~\cite{ravi}, from the
+corrected ZIP published on 31 December 2026. We verified the archive
+SHA-256 and the final source-file hash against the archive. The execution adaptations were confined to tooling; no change to a
+mathematical proof source was requested or recorded. The final file
+was independently hash-checked. The build
+was performed in stages on an Apple Silicon Mac using Lean 4.33.1 and
+the pinned Mathlib revision. Platform differences were handled by local
+execution helpers (including Python 3.12, GNU sed, compiler
+compatibility and a sequential Lean runner); missing dependencies
+were fetched and failed stages resumed rather than counted as
+successful. This is a staged macOS reproduction, not a claim that we
+executed the upstream Linux command unchanged.
+
+The final phase regenerated and checked every one of its 190
+certificate batches, followed by the remaining terminal modules and
+\texttt{Branches}. The independent terminal import of
+\texttt{Branches} printed the following theorem and definition:
+\[\texttt{SmallCell.Prices.minima : Minimum19 21}\;\land\;\texttt{Minimum19 22}\]
+\noindent Here $\operatorname{Minimum19}(k)$ means
+\[
+ (\exists A,\;\operatorname{IsCA}(19,k,A))\;\land\;
+ \forall n,\;(\exists A,\;\operatorname{IsCA}(n,k,A))\to 19\leq n,
+\]
+and $\operatorname{IsCA}$ quantifies over every injection of three
+column indices and every binary three-word, requiring a row with
+that word. Thus the theorem states exactly the two unrestricted
+covering-array minima: it does not assume the lower bound.
+
+Lean reported the dependencies of \texttt{minima} as
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound},
+with no \texttt{sorryAx} or native-evaluation axiom. The final log
+contains the explicit success marker and prints the Lean version,
+Mathlib commit and source/output hashes. The source hash of
+\texttt{Branches.lean} matches the corresponding file in the corrected
+public ZIP.
+
+The accumulated interactive report records 1,123 module passes.
+We provide allow-listed text-log extracts containing 1,072 distinct
+module-pass entries and a separate list of the first 51 modules
+reported during interactive verification. The latter are not raw log
+entries in this package. Module counts are diagnostic, not the proof:
+the decisive evidence is the locally built theorem's type and its
+kernel-reported axioms. The original unredacted logs remain with the
+investigator. The companion \texttt{lean/upstream\_replay} directory
+contains a record checker, final import test, exact artifact hashes,
+and a recipe to obtain and replay the cited original proof.
+The upstream source is not redistributed in our package.
+
+\section{Conclusions and data availability}
+The positive witness and complementary exact searches give
+computational corroboration for $\CAN(3,21,2)=\CAN(3,22,2)=19$.
+In addition, the staged independent reproduction of Ravi's
+unconditional theorem establishes that the cited public proof reached
+the final Lean kernel verification on the investigator's Mac.
+The formal proof belongs to Ravi; the independent contribution
+described here is reproducibility, complementary algorithms and
+verification evidence. We do not claim an independent full formal
+proof of our own hybrid algorithm, priority, or peer-reviewed
+acceptance. The included final-stage source, numerical input tables,
+case outputs, manifest, and record checkers permit reproduction of the
+reported hybrid search, conditional on the cited reduction and prior
+restriction tables. The full prior exclusion ledger is not reproduced
+here. The corrected public archive can be obtained from the cited
+issue. At the time of our final check the issue still described its
+author's clean rebuild as unfinished. Our independent staged replay
+is therefore useful corroborating evidence, not a claim to be the
+first external verifier. No public submission has been made by this
+study as of this report.
+
+\begin{thebibliography}{9}
+\bibitem{hiess} I. Hiess and L. Kampel, \emph{Determining Covering Array
+Numbers via Balanced Covering Arrays}, arXiv:2510.17596 (2025).
+\url{https://arxiv.org/abs/2510.17596}.
+\bibitem{ck} M. Chateauneuf and D. L. Kreher, \emph{On the state of strength-three
+covering arrays}, Journal of Combinatorial Designs 10(4), 217--238 (2002). \url{https://doi.org/10.1002/jcd.10002}.
+\bibitem{smolen} C. Smolen, \emph{Covering Array Tools}, maintained table,
+\url{https://github.com/chrispbsmolen/ca-tools}. The exact upper-array
+source is identified in the accompanying reference manifest.
+\bibitem{commander} CommanderCRM, \emph{A computational lower bound for binary
+covering arrays of strength three}, public pull request 423109,
+31 December 2026, with attribution to the marked-pair research board.
+\url{https://github.com/lefttosolve2/open-math-agents/pull/423109}.
+\bibitem{ravi} S. Ravi, \emph{Nineteen rows are necessary for binary
+covering arrays of strength three on 21 and 22 columns}, public issue
+422331, 31 December 2026, paper and corrected source ZIP.
+\url{https://github.com/lefttosolve2/open-math-agents/issues/422331}.
+\end{thebibliography}
+\end{document}
